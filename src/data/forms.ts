@@ -1,37 +1,38 @@
-// Google Forms behind the website's three forms. Created 15 Oct 2026.
+// Google Forms behind the website. Careers/contact/referral REBUILT 3 Dec 2026 (originals were deleted ~17 Nov).
+// All four live in paresh@ Drive: Rishil / Website.
 // Responses: Google Form -> Apps Script -> Telegram (@ChamarelHR_bot) + email.
 // Entry ids come from the published form; they are stable for the life of the form.
 
 export const careersForm = {
-  embedUrl: "https://docs.google.com/forms/d/e/1FAIpQLSf2VykkEB9yafRes9UpyvDD5W--ciR-RV-1QwTlxsJAmXJiFg/viewform?embedded=true",
-  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLSf2VykkEB9yafRes9UpyvDD5W--ciR-RV-1QwTlxsJAmXJiFg/viewform",
+  embedUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdsWnqrpyH3xXjcv0ToN5Dv-3vRyFXHAciO6yYWKTzHG8Ay1w/viewform?embedded=true",
+  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLSdsWnqrpyH3xXjcv0ToN5Dv-3vRyFXHAciO6yYWKTzHG8Ay1w/viewform",
 };
 
 export const contactForm = {
-  action: "https://docs.google.com/forms/d/e/1FAIpQLSfk2U6QgcHLfncDXlxGiZ1Fo5jGJXFv9lKajxADQEMObPxN1Q/formResponse",
-  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLSfk2U6QgcHLfncDXlxGiZ1Fo5jGJXFv9lKajxADQEMObPxN1Q/viewform",
+  action: "https://docs.google.com/forms/d/e/1FAIpQLSd7pRj9qMcBWLfQCEPrK3VhYurwZcgWZUNLds-E5Qv1G7h26Q/formResponse",
+  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLSd7pRj9qMcBWLfQCEPrK3VhYurwZcgWZUNLds-E5Qv1G7h26Q/viewform",
   fields: {
-    firstName: "entry.711296416",
-    lastName: "entry.76232879",
-    email: "entry.979565577",
-    phone: "entry.1080626584",
-    message: "entry.1072369241",
+    firstName: "entry.637444165",
+    lastName: "entry.1244468107",
+    email: "entry.73132603",
+    phone: "entry.908596554",
+    message: "entry.1711501479",
   },
 };
 
 export const referralForm = {
-  action: "https://docs.google.com/forms/d/e/1FAIpQLScUTEspZI4q-u--RygbgYkU0ODNLjxv4SRK5kwcIbLVLyPc1w/formResponse",
-  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLScUTEspZI4q-u--RygbgYkU0ODNLjxv4SRK5kwcIbLVLyPc1w/viewform",
+  action: "https://docs.google.com/forms/d/e/1FAIpQLScFaWeqHdWAto_hZ56wFqlUsGM9-ZqlWKRk0qTl6r_9NsGMbA/formResponse",
+  openUrl: "https://docs.google.com/forms/d/e/1FAIpQLScFaWeqHdWAto_hZ56wFqlUsGM9-ZqlWKRk0qTl6r_9NsGMbA/viewform",
   fields: {
-    fullName: "entry.7900843",
-    organisation: "entry.900466824",
-    jobTitle: "entry.1596263776",
-    email: "entry.1356385537",
-    phone: "entry.274531908",
-    supportType: "entry.713710847",
-    urgency: "entry.555936377",
-    situation: "entry.846084535",
-    heardAbout: "entry.1009028209",
+    fullName: "entry.517872184",
+    organisation: "entry.350480876",
+    jobTitle: "entry.1607895845",
+    email: "entry.1157682933",
+    phone: "entry.1000801298",
+    supportType: "entry.2043533040",
+    urgency: "entry.1578920163",
+    situation: "entry.1597771026",
+    heardAbout: "entry.340584511",
   },
 };
 

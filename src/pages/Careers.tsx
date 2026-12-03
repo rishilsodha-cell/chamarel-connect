@@ -84,9 +84,9 @@ const Careers = () => (
               src={careersForm.embedUrl}
               title="Chamarel Healthcare application form"
               loading="lazy"
-              /* Measured against the live form: 3031px at 768w, 3324px at 390w.
+              /* Measured against the live form: 2473px at 768w, 2690px at 390w (rebuilt form, 3 Dec 2026).
                  Sized generously so the embed never gets its own scrollbar. */
-              className="w-full border-0 h-[3500px] sm:h-[3200px]"
+              className="w-full border-0 h-[2900px] sm:h-[2700px]"
             >
               Loading…
             </iframe>
