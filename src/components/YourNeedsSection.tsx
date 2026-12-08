@@ -77,7 +77,7 @@ const SensoryRoomFeature = () => (
           >
             <img
               src={sensoryRoomImg}
-              alt="The sensory room at Perrin House, 145 Perne Road, labelled: cinema facility, mood lighting, tactile sensory board, sensory bubble tube, soft-play matting and tactile wall panels"
+              alt="The sensory room at Perrin House, Cambridge, labelled: cinema facility, mood lighting, tactile sensory board, sensory bubble tube, soft-play matting and tactile wall panels"
               loading="lazy"
               className="w-full h-auto"
             />
@@ -88,7 +88,7 @@ const SensoryRoomFeature = () => (
           <p className="text-xs uppercase tracking-[0.2em] text-accent mb-3">Autism &amp; complex behaviour</p>
           <h3 className="text-2xl md:text-3xl font-medium mb-4">See the sensory room at Perrin House</h3>
           <p className="text-primary-foreground/80 leading-relaxed text-sm mb-4">
-            At 145 Perne Road, Cambridge, we built a dedicated sensory room for the people we support
+            At Perrin House in Cambridge there is a dedicated sensory room for the people we support
             who are autistic or whose behaviour can challenge. It gives them a calm, low-arousal space to
             regulate, to step away when things feel overwhelming, and to enjoy sensory activity on their
             own terms.

@@ -3,15 +3,12 @@ import { tourForm } from "@/data/forms";
 import longstantonImg from "@/assets/homes/longstanton.jpg";
 import longstantonGardenImg from "@/assets/homes/longstanton-garden.jpg";
 import longstantonActivityImg from "@/assets/homes/longstanton-activity.jpg";
-import egreemontImg from "@/assets/homes/egreemont-court.jpg";
 import egreemontDrivewayImg from "@/assets/homes/egreemont-driveway.jpg";
 import egreemontGardenImg from "@/assets/homes/egreemont-garden.jpg";
-import perrinImg from "@/assets/homes/perrin-house.jpg";
 import perrinFlat2Img from "@/assets/homes/perrin-flat2.jpg";
 import perrinFlat3Img from "@/assets/homes/perrin-flat3.jpg";
 import perrinFlat4Img from "@/assets/homes/perrin-flat4.jpg";
 import perrinSensoryImg from "@/assets/homes/perrin-sensory-room-labelled.jpg";
-import millRoadImg from "@/assets/homes/mill-road.jpg";
 
 export interface Home {
   /** Stable key; also the ?home= value that pre-selects this home on the form. */
@@ -20,7 +17,6 @@ export interface Home {
   /** Exact option string on the Google Form — must match or the answer is dropped. */
   formValue: string;
   area: string;
-  address: string;
   /** "LD residential care home" is the required phrasing for Longstanton. */
   serviceType: string;
   status: "open" | "opening-soon";
@@ -39,7 +35,6 @@ export const homes: Home[] = [
     name: "Chamarel, Longstanton",
     formValue: tourForm.homeOptions.longstanton,
     area: "Cambridgeshire",
-    address: "8 High Street, Longstanton, Cambridge CB24 3BP",
     serviceType: "LD residential care home",
     status: "open",
     blurb:
@@ -59,7 +54,6 @@ export const homes: Home[] = [
     name: "Egreemont Court",
     formValue: tourForm.homeOptions.egreemont,
     area: "Wembley, London",
-    address: "Sudbury Hill Close, Wembley HA0",
     serviceType: "Supported living",
     status: "open",
     blurb:
@@ -70,15 +64,14 @@ export const homes: Home[] = [
       "Flexible 1:1 and enhanced support",
       "On-site staff, waking and sleep-in",
     ],
-    hero: egreemontImg,
-    gallery: [egreemontImg, egreemontDrivewayImg, egreemontGardenImg],
+    hero: egreemontGardenImg,
+    gallery: [egreemontGardenImg, egreemontDrivewayImg],
   },
   {
     slug: "perrin-house",
     name: "Perrin House",
     formValue: tourForm.homeOptions.perrin,
     area: "Cambridge",
-    address: "145 Perne Road, Cambridge CB1 3NT",
     serviceType: "Supported living",
     status: "open",
     blurb:
@@ -89,29 +82,26 @@ export const homes: Home[] = [
       "Dedicated sensory room",
       "5 minutes from Addenbrooke's Hospital",
     ],
-    hero: perrinImg,
-    gallery: [perrinImg, perrinSensoryImg, perrinFlat3Img, perrinFlat2Img, perrinFlat4Img],
+    hero: perrinFlat3Img,
+    gallery: [perrinFlat3Img, perrinSensoryImg, perrinFlat2Img, perrinFlat4Img],
   },
   {
     slug: "mill-road",
-    name: "Mill House, 280 Mill Road",
+    name: "Mill House",
     formValue: tourForm.homeOptions.millRoad,
     area: "Cambridge",
-    address: "280 Mill Road, Cambridge CB1 3NL",
     serviceType: "Supported living",
     status: "opening-soon",
     blurb:
       "Self-contained flats in central Cambridge, part of our three-home Cambridge group. Register your interest now and we will send the tour and floor plans as soon as they are ready.",
     facts: ["Central Cambridge", "Self-contained flats", "Part of the 20-room Cambridge group"],
-    hero: millRoadImg,
-    gallery: [millRoadImg],
+    gallery: [],
   },
   {
     slug: "cedar-house",
-    name: "Cedar House, 46 Perne Road",
+    name: "Cedar House",
     formValue: tourForm.homeOptions.cedar,
     area: "Cambridge",
-    address: "46 Perne Road, Cambridge CB1 3NT",
     serviceType: "Supported living",
     status: "opening-soon",
     blurb:

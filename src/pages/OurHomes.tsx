@@ -84,7 +84,7 @@ const HomeCard = ({ home, onRequest }: { home: Home; onRequest: (home: Home) => 
         <h3 className="text-xl font-medium">{home.name}</h3>
         <p className="flex items-center gap-1.5 text-sm text-muted-foreground mt-1.5">
           <MapPin size={14} strokeWidth={1.8} />
-          {home.address}
+          {home.area}
         </p>
         <p className="text-sm text-foreground/75 leading-relaxed mt-4">{home.blurb}</p>
 
